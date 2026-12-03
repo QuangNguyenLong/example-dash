@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+    <title>Simple DASH Client</title>
+    <style>
+        video {
+            width: 640px;
+            height: 360px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Lab 5.1 QoE evaluation of video streaming </h2>
+
+    <p>Perform the following tasks using Linux tc netem:</p>
+
+    <ol>
+        <li>Play the video under normal network conditions.</li>
+        <li>Increase network latency.</li>
+        <li>Introduce jitter and packet loss.</li>
+        <li>Observe the impact on video playback quality.</li>
+        <li>Use Wireshark to measure network performance metrics.</li>
+    </ol>
+
+    <video id="videoPlayer" controls></video>
+    <script src="/lib/dash.all.min.js"></script>
+    <script src="/simple_qos/app.js"></script>
+</body>
+</html>

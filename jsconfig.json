@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "checkJs": true,
+        "strict": false,
+        "allowJs": true
+    },
+    "include": [
+        "lib/*.js",
+        "lib/*.d.ts"
+, "lib/index.d.ts", "simple_abr/app.js"    ]
+}
