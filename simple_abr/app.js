@@ -7,7 +7,13 @@ const url = "../content/manifest.mpd";
 
 // --- TASK --- //  
 // Lab 6.2:
-// Run any adaptation method by configuring the player.rules bellow. 
+// Run at least 3 adaptation methods by configuring the player.rules bellow
+// under each throughput traces in /simple_abr/report_bicycle_0001.log, and report the 
+// following metrics:
+// 1. Average bitrate (kbps)
+// 2. Total rebuffering time (ms)
+// 3. Number of quality switches
+// 4. QoE score (use the formula in the lab 6.1) 
 // -------------- // 
 
 (function () {
