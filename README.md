@@ -13,7 +13,7 @@ If you already have setup your content server, you can move the root folder to `
 ```
 check: ffprobe -v error -select_streams v -show_entries stream=r_frame_rate -of csv=p=0 input.mp4
 ```
-2. Then change the FPS value in ./content/gen.sh thne run it to generate four video quality representations and one audio representation:
+2. Then change the FPS value in `./content/gen.sh` thne run it to generate four video quality representations and one audio representation:
 
 ```
 cd content
